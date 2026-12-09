@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-text-splitters
+langchain-chroma
+langchain-openai
+chromadb
+gradio
+python-dotenv
+rank_bm25
+pydantic
+langgraph
+dashscope

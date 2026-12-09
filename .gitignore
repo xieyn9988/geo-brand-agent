@@ -1,0 +1,34 @@
+# ---- Secrets ----
+.env
+.env.*
+!.env.example
+
+# ---- Databases / vector store ----
+db/
+chroma_db/
+*.db
+*.sqlite
+*.sqlite3
+
+# ---- Logs ----
+*.log
+logs/
+
+# ---- Caches ----
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+htmlcov/
+.coverage
+
+# ---- Local agent / editor settings ----
+.claude/settings.local.json
+.idea/
+.vscode/
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
